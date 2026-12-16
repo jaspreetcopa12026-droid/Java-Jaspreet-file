@@ -1,0 +1,108 @@
+PROGRAM 1: SIMPLE TRY - CATCH EXAMPLE : <BR>
+<html>
+<body>
+<script>
+try
+{       
+          document.write(a);
+}
+catch(error)
+{
+             document.write("An error occurred!");
+}
+</script>
+</body>
+</html><hr>
+
+PROGRAM 2: DISPLAY ERROR MESSAGE : <BR>
+<html>
+<body>
+<script>
+try
+{
+           var result =10 / 0;
+            document.write(result);
+}
+catch(error)
+{
+             document.write("Error: " + error.message);
+}
+</script>
+</body>
+</html><hr>
+
+PROGRAM 3: USE TRY - CATCH -FINALLY THE FINALLY BLOCK ALWAYS EXECUTES WEATHER AN ERROR OCCURS OR NOT: <BR>
+<html>
+<body>
+<script>
+try
+{
+            document.write("This is try block <br>");
+                       document.write(a);
+}
+catch(error)
+{
+             document.write("Error Occurred<br>");
+}
+finally
+{
+              document.write("Finally Block Executed");
+}
+</script>
+</body>
+<html><hr>
+
+PROGRAM 4 : THROW A CUSTOM ERROR <BR>
+<html>
+<body>
+<script>
+ try
+{ 
+            var age = 15;
+          if(age < 18);
+         {
+                 throw "You are not eligible to vote";
+}
+
+      document.write("You are eligible to vote");
+}
+catch(error)
+{
+             document.write(error);
+}
+</script>
+</body>
+</html><hr>
+
+PROGRAM 5 : CHECK WHETHER A NUMBER IS POSITIVE OR NEGATIVE. <BR>
+<html>
+<body>
+<script>
+try
+{
+              var num = Number(prompt("Enter a number: "));
+
+      if(isNaN(num))
+      {
+       throw " Please enter a valid number " ;
+         }
+           if (num > 0)
+           {
+              document.write("Positive Number");
+             }
+                  else if (num <0)
+                {
+               document.write("Negative Number");
+                }
+                else
+               {
+                   document.write("Zero");
+              }
+catch(error)
+       {
+              document.write("Error : " + error);
+          }
+</script>
+</body>
+</html><hr>
+   

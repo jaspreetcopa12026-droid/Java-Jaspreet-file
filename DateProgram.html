@@ -1,0 +1,61 @@
+PROGRAM 1: DISPLAY CURRENT DATE AND TIME : <BR>
+<html>
+<body>
+<script>
+var today = new Date();
+ 
+               document.write(today);
+</script>
+</body>
+</html><hr>
+
+PROGRAM2 : DISPLAY CURRENT DAY, MONTH AND YEAR : <BR>
+<html>
+<body>
+<script>
+var today = new Date();
+                
+            document.write("Date = " + today.getDate() + "<br>");
+            document.write("Month = " + (today.getMonth() + 1) + "<br>");
+            document.write("Year = " + today.getFullYear());
+</script>
+</body>
+</html><hr>
+
+PROGRAM 3: DISPLAY CURRENT TIME : <BR>
+<html>
+<body>
+<script>
+var today = newDate();
+
+                  document.write("Hours = " + today.getHours() + "<br>");
+                  document.write("Minutes = " + today.getMinutes() + "<br>");
+                  document.write("Seconds = " + today.getSeconds());
+</script>
+</body>
+</html><hr>
+
+PROGRAM 4 : DISPLAY DAY OF THE WEEK: <BR>
+<html>
+<body>
+<script>
+var today = new Date();
+
+var days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+                    document.write( " Today is " + days[ today.getDay()] );
+</script>
+</body>
+</html><hr>
+
+PROGRAM 5 : DISPLAY A SPECIFIC DATE: <BR>
+<html>
+<body>
+<script>
+var d = new Date (2026, 11, 9);
+
+                 document.write(d);
+</script>
+</body>
+</html><hr>
+
